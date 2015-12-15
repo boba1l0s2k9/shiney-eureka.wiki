@@ -2,5 +2,6 @@
 * Item
    * Item
 
-[Hello]()
+[[Hello]]
+
 Welcome to the shiney-eureka wiki!
