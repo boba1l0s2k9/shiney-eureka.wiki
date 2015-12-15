@@ -2,6 +2,7 @@
 * Item
    * Item
 
-[[Hello]]
+* [[Hello]]
+* [[Foo]]
 
 Welcome to the shiney-eureka wiki!
